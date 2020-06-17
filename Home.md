@@ -1,1 +1,1 @@
-Welcome to the reaper-keys wiki!
+Check out https://gwatcha.github.io/reaper-keys/ for documentation
